@@ -1,0 +1,7 @@
+Data structures are fundamental concepts in computer science used to store, organize, and manage data efficiently.
+Common data structures include arrays, linked lists, stacks, queues, trees, graphs, and hash tables.
+Each data structure has specific use cases based on time and space complexity.
+Stacks follow the LIFO principle, while queues follow FIFO.
+Trees such as binary trees and heaps are widely used in searching and sorting algorithms.
+Graphs are used to represent networks, relationships, and paths.
+Efficient data structures improve algorithm performance and system scalability.

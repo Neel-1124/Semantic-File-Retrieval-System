@@ -1,0 +1,2 @@
+Semantic search improves traditional information retrieval by understanding
+the meaning behind user queries rather than relying on exact keyword matches.

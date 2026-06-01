@@ -1,0 +1,2 @@
+This project is developed using Java and focuses on object oriented programming concepts.
+It includes modular design, classes, inheritance, and file handling techniques.

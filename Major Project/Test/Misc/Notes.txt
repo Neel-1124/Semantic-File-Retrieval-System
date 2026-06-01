@@ -1,0 +1,5 @@
+These notes contain important concepts related to computer science and software development.
+Topics include programming fundamentals, algorithms, data structures, databases, and operating systems.
+Good notes help in revision, understanding problem-solving techniques, and preparing for exams.
+Clear documentation and structured notes improve learning efficiency.
+Notes are often used to summarize lectures, tutorials, and project research.

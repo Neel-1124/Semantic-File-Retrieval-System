@@ -1,0 +1,2 @@
+This Python project demonstrates text processing, indexing, and semantic search.
+The system is designed to work offline and uses machine learning concepts.

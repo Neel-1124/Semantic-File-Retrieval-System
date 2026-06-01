@@ -1,0 +1,5 @@
+This is a random text file containing general words and unrelated information.
+It is used for testing search accuracy and filtering irrelevant documents.
+The content does not focus on any specific technical topic.
+Random files help verify that semantic search correctly ranks relevant documents higher.
+This file should ideally have low similarity scores for most technical queries.
